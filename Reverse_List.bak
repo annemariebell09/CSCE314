@@ -1,0 +1,6 @@
+#lang racket
+
+(define(reverse lst)
+  (cond
+    ((null? lst) '() )
+    ( else (cdr (append (car lst) (reverse (cdr lst) ) ) ) ) ) )
